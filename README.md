@@ -18,7 +18,7 @@ Civil engineering resources for [GstarCAD](https://www.gstarcad.net) – survey 
 
 ## Getting started
 
-Start with the [GstarCAD free trial](https://www.gstarcad.net/download), then follow the [tutorials](https://www.gstarcad.net/tutorials/) to set up your civil drafting environment.
+Start with the [GstarCAD free trial](https://www.gstarcad.net/download), then follow the [tutorials](https://www.gstarcad.net/cad/) to set up your civil drafting environment.
 
 ## Related resources
 
